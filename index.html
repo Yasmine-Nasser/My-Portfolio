@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yasmine Altabakh | Frontend Developer</title>
+  <link rel="shortcut icon" href="y-combinator-brands-solid.png" type="image/x-icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Stars Canvas -->
+  <canvas id="starsCanvas"></canvas>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+    <i class="fas fa-moon" id="themeIcon"></i>
+  </button>
+
+  <!-- Navbar -->
+  <header class="navbar-wrapper">
+    <nav class="navbar" id="navbar">
+      <div class="navbar-top">
+        <span class="navbar-brand">YA</span>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+      <ul class="nav-list" id="navList">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="avatar-wrapper">
+      <div class="avatar-container">
+        <img src="yasmine.jpeg" alt="Yasmine Altabakh" class="avatar-img" />
+        <span class="wave-emoji">👋</span>
+      </div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Yasmine<br/><span>Altabakh</span></h1>
+      <p class="hero-desc">a front-end developer. I specialize in building modern, high-performance websites and applications, with a focus on <span class="highlight">React</span> and <span class="highlight">Next.js</span>.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-primary">Contact me here</a>
+        <a href="Yasmine-Nasser-CV.pdf" download class="btn btn-outline">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title scroll-animate">About Me</h2>
+      <div class="about-grid scroll-animate">
+        <div class="about-text">
+          <p>With a background spanning telesales, dental assistance, and reception, I developed strong communication, problem-solving, and client-management skills. Driven by a passion for technology, I transitioned into front-end web development — completing an intensive diploma at Route Academy and an Advanced Problem Solving Bootcamp at Elevate Academy.</p>
+          <br/>
+          <p>My core stack includes <span class="highlight">HTML5, CSS3, JavaScript, React.js</span>, and <span class="highlight">Next.js</span>. I thrive on transforming complex ideas into seamless, intuitive user experiences — delivering pixel-perfect, efficient code.</p>
+          <br/>
+          <p>I'm actively seeking a full-time Frontend Developer role where I can grow and contribute to meaningful projects.</p>
+        </div>
+        <div class="about-info">
+          <div class="info-card scroll-animate">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Alexandria, Egypt</span>
+          </div>
+          <div class="info-card scroll-animate">
+            <i class="fas fa-envelope"></i>
+            <span>yasminenasser34@gmail.com</span>
+          </div>
+          <div class="info-card scroll-animate">
+            <i class="fab fa-github"></i>
+            <a href="https://github.com/Yasmine-Nasser" target="_blank">github.com/Yasmine-Nasser</a>
+          </div>
+          <div class="info-card scroll-animate">
+            <i class="fab fa-linkedin"></i>
+            <a href="https://linkedin.com/in/yasmine-nasser99" target="_blank">linkedin.com/in/yasmine-nasser99</a>
+          </div>
+          <div class="info-card scroll-animate">
+            <i class="fas fa-phone"></i>
+            <span>(+20) 01273316894</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section" id="projects">
+    <div class="container">
+      <h2 class="section-title scroll-animate">My Projects</h2>
+      <div class="projects-grid">
+
+        <a href="https://yasmine-nasser.github.io/techHive-store/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #0d47a1, #42a5f5);">
+            <i class="fas fa-store project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>TechHive – Electronics Store</h3>
+            <p>Fully functional, offline-capable multi-page e-commerce site built with HTML5, Bootstrap 5, and Vanilla JavaScript. Features authentication flows, cart and wishlist systems, localStorage persistence, and dark/light theming.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>Bootstrap 5</span><span>JavaScript</span><span>localStorage</span><span>E-Commerce</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/TechHup-Store/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #0b3d91, #1e88e5);">
+            <i class="fas fa-laptop-house project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>TechHub – E-Commerce App</h3>
+            <p>Multi-page electronics store built with vanilla JavaScript. Features a fixed navbar with dropdowns, a canvas-animated hero slider, filterable product grid with search, product details pages, and a checkout flow with card preview and payment simulation.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Canvas API</span><span>E-Commerce</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/Yummy/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #7b2d8b, #c2185b);">
+            <i class="fas fa-utensils project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Yummy – Food Application</h3>
+            <p>Dynamic recipe website with real-time API integration. Features a vast recipe collection with seamless live data updates.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>JavaScript</span><span>TailwindCSS</span><span>API</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/Game-Reviews/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #1a1a2e, #16213e);">
+            <i class="fas fa-gamepad project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Game Reviews</h3>
+            <p>Responsive game browsing app with RapidAPI integration, category-based filtering, detailed game pages with screenshot gallery, and smooth loading animations.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>Bootstrap</span><span>JavaScript</span><span>ES6 Modules</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/Weather-APP/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #0f3460, #533483);">
+            <i class="fas fa-cloud-sun project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Weather App</h3>
+            <p>Real-time weather application fetching live data via OpenWeatherMap API. Allows users to search any city for instant weather details.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>API</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/Managment-system-with-validation/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #1b4332, #2d6a4f);">
+            <i class="fas fa-tasks project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Product Management System</h3>
+            <p>Full CRUD application with real-time form validation and advanced DOM manipulation using vanilla JavaScript.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Validation</span>
+            </div>
+          </div>
+        </a>
+
+        <a href="https://yasmine-nasser.github.io/Mealify/" target="_blank" class="project-card scroll-animate">
+          <div class="project-img" style="background: linear-gradient(135deg, #2e7d32, #66bb6a);">
+            <i class="fas fa-drumstick-bite project-icon"></i>
+          </div>
+          <div class="project-info">
+            <h3>Mealify – Restaurant Landing Page</h3>
+            <p>Elegant restaurant landing page showcasing chefs, a food gallery, and a contact section with an embedded map, built with a fully responsive vanilla layout and light/dark variants.</p>
+            <div class="project-tags">
+              <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Skills</h2>
+      <div class="skills-grid scroll-animate">
+        <div class="skill-badge"><i class="fab fa-html5"></i> HTML5</div>
+        <div class="skill-badge"><i class="fab fa-css3-alt"></i> CSS3</div>
+        <div class="skill-badge"><i class="fab fa-sass"></i> SASS/SCSS</div>
+        <div class="skill-badge"><i class="fab fa-bootstrap"></i> Bootstrap</div>
+        <div class="skill-badge">🌊 TailwindCSS</div>
+        <div class="skill-badge"><i class="fab fa-js"></i> JavaScript</div>
+        <div class="skill-badge">⚡ ES6+</div>
+        <div class="skill-badge"><i class="fab fa-react"></i> React.js</div>
+        <div class="skill-badge">▲ Next.js</div>
+        <div class="skill-badge">🔷 OOP</div>
+        <div class="skill-badge">🔗 REST APIs</div>
+        <div class="skill-badge"><i class="fab fa-git-alt"></i> Git & GitHub</div>
+        <div class="skill-badge">🧩 Problem Solving</div>
+        <div class="skill-badge">🌳 Data Structures</div>
+        <div class="skill-badge">⚙️ C++</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Experience & Education</h2>
+      <div class="timeline">
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Dec 2024 – Apr 2025</span>
+            <h3>Advanced Problem Solving</h3>
+            <h4>Elevate Academy · Alexandria</h4>
+            <p>Mastered core data structures, sorting and searching algorithms, and dynamic programming in JavaScript and C++.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">Feb 2024 – Sep 2024</span>
+            <h3>Frontend Development Diploma</h3>
+            <h4>Route Academy · Alexandria</h4>
+            <p>Developed responsive web applications using HTML5, CSS3, JavaScript ES6+, and React.js. Integrated RESTful APIs and optimized performance.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item scroll-animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2021</span>
+            <h3>Medical Science</h3>
+            <h4>Alexandria University</h4>
+            <p>Pre-Medical Sciences — affiliated with the Faculty of Medicine.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title scroll-animate">Contact Me</h2>
+      <p class="contact-sub scroll-animate">Please contact me directly at <a href="mailto:yasminenasser34@gmail.com" class="highlight">yasminenasser34@gmail.com</a> or through this form.</p>
+      <form class="contact-form scroll-animate" id="contactForm">
+        <input type="email" placeholder="Your email" class="form-input" required />
+        <textarea placeholder="Your message" class="form-input form-textarea" rows="5" required></textarea>
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <div class="social-links scroll-animate">
+        <a href="https://github.com/Yasmine-Nasser" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/yasmine-nasser99" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:yasminenasser34@gmail.com" title="Email"><i class="fas fa-envelope"></i></a>
+        <a href="tel:+201273316894" title="Phone"><i class="fas fa-phone"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>© 2025 Yasmine Altabakh. All rights reserved.</p>
+    <p class="footer-sub">Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
